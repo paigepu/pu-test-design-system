@@ -1,0 +1,91 @@
+:root {
+  --cg-primitive-color-prageru-blue-100: #B7F4FF;
+  --cg-primitive-color-prageru-blue-200: #97D6FF;
+  --cg-primitive-color-prageru-blue-300: #78B8F6;
+  --cg-primitive-color-prageru-blue-400: #5B9EDA;
+  --cg-primitive-color-prageru-blue-500: #3B84BF;
+  --cg-primitive-color-prageru-blue-600: #0B6CA4;
+  --cg-primitive-color-prageru-blue-700: #005287;
+  --cg-primitive-color-prageru-blue-800: #00396B;
+  --cg-primitive-color-prageru-blue-900: #002150;
+
+  --cg-primitive-color-prageru-orange-100: #FFAE5F;
+  --cg-primitive-color-prageru-orange-200: #FF8C3F;
+  --cg-primitive-color-prageru-orange-300: #FA6818;
+  --cg-primitive-color-prageru-orange-400: #E74C00;
+  --cg-primitive-color-prageru-orange-500: #CE3500;
+  --cg-primitive-color-prageru-orange-600: #B51800;
+  --cg-primitive-color-prageru-orange-700: #970400;
+  --cg-primitive-color-prageru-orange-800: #760000;
+  --cg-primitive-color-prageru-orange-900: #560000;
+
+  --cg-primitive-color-prageru-secondary-blue-100: #BAF0FF;
+  --cg-primitive-color-prageru-secondary-blue-200: #9AD5FF;
+  --cg-primitive-color-prageru-secondary-blue-300: #79BAFF;
+  --cg-primitive-color-prageru-secondary-blue-400: #539FFF;
+  --cg-primitive-color-prageru-secondary-blue-500: #0D84FF;
+  --cg-primitive-color-prageru-secondary-blue-600: #006AE5;
+  --cg-primitive-color-prageru-secondary-blue-700: #0051C7;
+  --cg-primitive-color-prageru-secondary-blue-800: #0039A9;
+  --cg-primitive-color-prageru-secondary-blue-900: #002389;
+
+  --cg-primitive-color-prageru-teal-100: #68F1F1;
+  --cg-primitive-color-prageru-teal-200: #45D5D5;
+  --cg-primitive-color-prageru-teal-300: #0BBABA;
+  --cg-primitive-color-prageru-teal-400: #009D9E;
+  --cg-primitive-color-prageru-teal-500: #008283;
+  --cg-primitive-color-prageru-teal-600: #006769;
+  --cg-primitive-color-prageru-teal-700: #004D50;
+  --cg-primitive-color-prageru-teal-800: #003538;
+  --cg-primitive-color-prageru-teal-900: #001F1E;
+
+  --cg-primitive-color-prageru-forest-green-100: #91FF88;
+  --cg-primitive-color-prageru-forest-green-200: #71E36B;
+  --cg-primitive-color-prageru-forest-green-300: #54C751;
+  --cg-primitive-color-prageru-forest-green-400: #33AB37;
+  --cg-primitive-color-prageru-forest-green-500: #07901B;
+  --cg-primitive-color-prageru-forest-green-600: #007503;
+  --cg-primitive-color-prageru-forest-green-700: #005A00;
+  --cg-primitive-color-prageru-forest-green-800: #004000;
+  --cg-primitive-color-prageru-forest-green-900: #002800;
+
+  --cg-primitive-color-prageru-lime-100: #CBFF84;
+  --cg-primitive-color-prageru-lime-200: #ADE267;
+  --cg-primitive-color-prageru-lime-300: #90C54C;
+  --cg-primitive-color-prageru-lime-400: #74A930;
+  --cg-primitive-color-prageru-lime-500: #588D0F;
+  --cg-primitive-color-prageru-lime-600: #3C7301;
+  --cg-primitive-color-prageru-lime-700: #1F5900;
+  --cg-primitive-color-prageru-lime-800: #093F00;
+  --cg-primitive-color-prageru-lime-900: #042700;
+
+  --cg-primitive-color-prageru-yellow-100: #FFDF59;
+  --cg-primitive-color-prageru-yellow-200: #F7BC33;
+  --cg-primitive-color-prageru-yellow-300: #D9A113;
+  --cg-primitive-color-prageru-yellow-400: #BB8800;
+  --cg-primitive-color-prageru-yellow-500: #9D6F00;
+  --cg-primitive-color-prageru-yellow-600: #815700;
+  --cg-primitive-color-prageru-yellow-700: #664000;
+  --cg-primitive-color-prageru-yellow-800: #4E2800;
+  --cg-primitive-color-prageru-yellow-900: #3A0F00;
+
+  --cg-primitive-color-prageru-red-100: #FFA2A5;
+  --cg-primitive-color-prageru-red-200: #FF8187;
+  --cg-primitive-color-prageru-red-300: #FF5A66;
+  --cg-primitive-color-prageru-red-400: #F1344C;
+  --cg-primitive-color-prageru-red-500: #D8173A;
+  --cg-primitive-color-prageru-red-600: #BA0026;
+  --cg-primitive-color-prageru-red-700: #990012;
+  --cg-primitive-color-prageru-red-800: #7A0000;
+  --cg-primitive-color-prageru-red-900: #5B0000;
+
+  --cg-primitive-color-prageru-purple-100: #FFDDFF;
+  --cg-primitive-color-prageru-purple-200: #F6B7F6;
+  --cg-primitive-color-prageru-purple-300: #DB9BDA;
+  --cg-primitive-color-prageru-purple-400: #BF80BE;
+  --cg-primitive-color-prageru-purple-500: #A367A3;
+  --cg-primitive-color-prageru-purple-600: #884E89;
+  --cg-primitive-color-prageru-purple-700: #6E366F;
+  --cg-primitive-color-prageru-purple-800: #551E57;
+  --cg-primitive-color-prageru-purple-900: #3D033F;
+}

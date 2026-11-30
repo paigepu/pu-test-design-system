@@ -1,0 +1,98 @@
+.cg-button {
+  --button-height: var(--cg-size-button-md-height, 40px);
+  --button-padding: var(--cg-space-button-md-inline, 18px);
+  --button-font-size: 16px;
+  --button-default: var(--cg-action-primary-default, var(--cg-primitive-color-prageru-orange-300));
+  --button-pressed: var(--cg-action-primary-pressed, var(--cg-primitive-color-prageru-orange-400));
+  --button-focus-ring: var(--cg-action-primary-focus-ring, var(--cg-primitive-color-prageru-orange-500));
+  --button-label: var(--cg-action-primary-label, #fff);
+  --button-hover: var(--cg-action-primary-hover, radial-gradient(
+    ellipse 75% 150% at 100% 114.2% in srgb,
+    #ffb70f 0%, #ff8608 50%, #ff5400 100%
+  ));
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+  min-block-size: var(--button-height);
+  padding: 0 var(--button-padding);
+  border: 0;
+  border-radius: var(--cg-radius-pill, 100px);
+  background: var(--button-default);
+  color: var(--button-label);
+  font: 500 var(--button-font-size) / 24px Roboto, Arial, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.cg-button[data-variant='secondary'] {
+  --button-default: var(--cg-action-secondary-default, var(--cg-primitive-color-prageru-blue-700));
+  --button-pressed: var(--cg-action-secondary-pressed, var(--cg-primitive-color-prageru-blue-800));
+  --button-focus-ring: var(--cg-action-secondary-focus-ring, var(--cg-primitive-color-prageru-secondary-blue-700));
+  --button-label: var(--cg-action-secondary-label, #fff);
+  --button-hover: linear-gradient(
+    to bottom in srgb,
+    var(--cg-action-secondary-start, #0077c7),
+    var(--cg-action-secondary-end, #00426e)
+  );
+}
+
+.cg-button[data-size='sm'] {
+  --button-height: var(--cg-size-button-sm-height, 32px);
+  --button-padding: var(--cg-space-button-sm-inline, 15px);
+  --button-font-size: 14px;
+}
+
+.cg-button[data-size='xs'] {
+  --button-height: var(--cg-size-button-xs-height, 24px);
+  --button-padding: var(--cg-space-button-xs-inline, 17px);
+  --button-font-size: 12px;
+}
+
+.cg-button:where(
+  :hover:not(:focus-visible, :disabled, [data-button-preview]),
+  [data-button-preview='hover'],
+  [data-pending]
+) {
+  background: var(--button-hover);
+}
+
+.cg-button:where(
+  :active:not(:disabled, [data-pending], [data-button-preview]),
+  [data-button-preview='pressed']
+) {
+  background: var(--button-pressed);
+}
+
+.cg-button:where(:focus-visible, [data-button-preview='focus']) {
+  outline: none;
+}
+
+.cg-button:where(:focus-visible, [data-button-preview='focus'])::after {
+  position: absolute;
+  inset: -6px;
+  border: 2px solid var(--button-focus-ring);
+  border-radius: 26px;
+  pointer-events: none;
+  content: '';
+}
+
+.cg-button[data-pending] {
+  cursor: progress;
+}
+
+.cg-button__pending {
+  flex: none;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.cg-button:disabled {
+  background: var(--cg-surface-subtle, #e6e6e6);
+  color: var(--cg-text-disabled, #535966);
+  cursor: not-allowed;
+}

@@ -1,0 +1,21 @@
+.button-variants {
+  overflow-x: auto;
+  padding: 8px;
+  font: 14px / 1.5 system-ui, sans-serif;
+}
+
+.button-variants table {
+  border-collapse: separate;
+  border-spacing: 12px 16px;
+}
+
+.button-variants th {
+  text-align: start;
+}
+
+.button-interactive {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  font: 14px / 1.5 system-ui, sans-serif;
+}
