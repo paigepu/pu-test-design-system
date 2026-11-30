@@ -33,7 +33,7 @@ function Typography() {
         <p className="pu-type-body-l foundation-page__intro">
           Use Roboto across the site. Reserve Roboto Condensed Bold for uppercase editorial displays, such as campaign heroes and series titles.
         </p>
-        <a href="https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-607">View Typography in Figma</a>
+        <a href="https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1093">View Typography in Figma</a>
       </header>
       <dl className="type-scale" aria-label="Type scale">
         {styles.map(({ key, name, spec, sample }) => (

@@ -11,7 +11,7 @@ const meta = {
   tags: ['autodocs'],
   parameters: {
     layout: 'centered',
-    docs: { description: { component: 'The 24px artwork from the [Figma icon set](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-411).' } },
+    docs: { description: { component: 'The 24px artwork from the [Figma icon set](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1904).' } },
   },
 } satisfies Meta<typeof Icon>;
 

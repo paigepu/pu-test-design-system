@@ -11,7 +11,7 @@ const meta = {
   tags: ['autodocs'],
   args: { label: 'Email address', type: 'email', placeholder: email, hint },
   parameters: {
-    docs: { description: { component: 'Editable input, hint and error treatment from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-453).' } },
+    docs: { description: { component: 'Editable input, hint and error treatment from [Figma](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1921).' } },
   },
 } satisfies Meta<typeof TextField>;
 

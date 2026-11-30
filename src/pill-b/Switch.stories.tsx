@@ -8,7 +8,7 @@ const meta = {
   tags: ['autodocs'],
   args: { label: 'Autoplay next video' },
   parameters: {
-    docs: { description: { component: 'The on, off, and disabled states from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-520).' } },
+    docs: { description: { component: 'The on, off, and disabled states from [Figma](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1988).' } },
   },
 } satisfies Meta<typeof Switch>;
 

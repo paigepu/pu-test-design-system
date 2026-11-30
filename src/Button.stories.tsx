@@ -12,7 +12,7 @@ const meta = {
     ...buttonMeta.parameters,
     docs: {
       description: {
-        component: 'Choose the [Primary](https://www.figma.com/design/h7W0dZwiInkBNEpQ5z4IMW?node-id=34-3) or [Secondary](https://www.figma.com/design/h7W0dZwiInkBNEpQ5z4IMW?node-id=48-665) variant. Use pending while an action is in progress and disabled when it is unavailable. The Primary white label on orange is below WCAG AA contrast for these text sizes.',
+        component: 'Choose the [Primary](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1698) or [Secondary](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1359) variant. Use pending while an action is in progress and disabled when it is unavailable. The Primary white label on orange is below WCAG AA contrast for these text sizes.',
       },
     },
   },

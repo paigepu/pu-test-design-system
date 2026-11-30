@@ -11,7 +11,7 @@ const meta = {
   argTypes: { variant: { control: 'inline-radio', options: ['filled', 'ghost'] } },
   parameters: {
     layout: 'centered',
-    docs: { description: { component: 'Filled and Ghost versions from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-385). Give each icon button an accessible label.' } },
+    docs: { description: { component: 'Filled and Ghost versions from [Figma](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1891). Give each icon button an accessible label.' } },
   },
 } satisfies Meta<typeof IconButton>;
 

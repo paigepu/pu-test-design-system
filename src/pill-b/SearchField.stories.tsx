@@ -8,7 +8,7 @@ const meta = {
   tags: ['autodocs'],
   args: { label: 'Search', placeholder: 'Search' },
   parameters: {
-    docs: { description: { component: 'Native search input with the Default and Focused styles from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-484).' } },
+    docs: { description: { component: 'Native search input with the Default and Focused styles from [Figma](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1952).' } },
   },
 } satisfies Meta<typeof SearchField>;
 

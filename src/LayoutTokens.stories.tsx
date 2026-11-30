@@ -45,7 +45,7 @@ function LayoutTokens() {
         <p className="pu-type-body-l foundation-page__intro">
           The scale uses a 4px base grid. Layouts use 12 columns, a 1280px maximum content width, 24px desktop gutters, and 16px mobile margins.
         </p>
-        <a href="https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-697">View these tokens in Figma</a>
+        <a href="https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1196">View these tokens in Figma</a>
       </header>
       <section aria-labelledby="spacing-title">
         <h2 id="spacing-title" className="pu-type-heading-h3">Spacing</h2>

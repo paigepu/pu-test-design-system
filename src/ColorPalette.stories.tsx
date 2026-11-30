@@ -58,7 +58,7 @@ function PragerUColorPalette() {
         <p className="color-palette__eyebrow">Foundations</p>
         <h1>Color</h1>
         <p>Primitives hold the raw colors. Use semantic tokens to apply colors by role in Light and Dark modes.</p>
-        <a href="https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-141">
+        <a href="https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-567">
           View Color in Figma
         </a>
       </header>

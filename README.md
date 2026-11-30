@@ -1,18 +1,24 @@
 # PU Test Design System
 
-The PragerU design system in React and TypeScript. Storybook includes the [primary button](https://www.figma.com/design/h7W0dZwiInkBNEpQ5z4IMW?node-id=34-3), [secondary button](https://www.figma.com/design/h7W0dZwiInkBNEpQ5z4IMW?node-id=48-665), and [color palette](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-141).
+The PragerU design system in React and TypeScript. The [PU Design System Figma file](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=0-1) follows the same Foundations and Components structure as Storybook.
 
-Each button includes three sizes, six states, and an interactive example. The v1 palette defines 46 primitive colors and 38 semantic roles in `src/colors.css`. Light is the default. Set `data-pu-theme="dark"` on a container to use the Dark roles inside it.
+## Foundations
 
-## Pill B components
+- [Color](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-567) defines 46 primitive colors and 38 semantic roles in `src/colors.css`. Light is the default. Set `data-pu-theme="dark"` on a container for Dark mode.
+- [Typography](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1093) defines 17 type styles in `src/typography.css`. Each style has a `--pu-type-*` font token and a `.pu-type-*` class for the full treatment, including letter spacing and casing.
+- [Spacing, Radius & Elevation](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1196) documents spacing, radius, elevation, focus, and grid tokens in `src/layout.css`.
+- [Icons](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1904) contains the 24px icon catalog.
 
-Under Components, Storybook lists Button, Icon Button, Text Field, Search Field, Checkbox, and Switch. The Button playground and variant grid cover both Primary and Secondary. The Pill B controls and the 24px icon catalog come from the [v1 Components page](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=2-132). The icon catalog lives under Foundations. The controls use native HTML and the v1 color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
+## Components
 
-## Typography and layout
+- Button · [Primary](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1698) and [Secondary](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1359). Both have three sizes and six states.
+- [Icon Button](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1891)
+- [Text Field](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1921)
+- [Search Field](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1952)
+- [Checkbox](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1959)
+- [Switch](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1988)
 
-Import `src/typography.css` for the 17 type styles. Each style has a `--pu-type-*` font token and a `.pu-type-*` class. Use the classes to apply letter spacing and casing alongside the font.
-
-Import `src/layout.css` for spacing, radius, elevation, the focus ring, and grid settings. Storybook demonstrates the values from the [Typography](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-607) and [Spacing, Radius & Elevation](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77/PragerU-Design-System-v1?node-id=2-697) frames.
+The Pill B controls use native HTML and the color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
 
 ## Run locally
 

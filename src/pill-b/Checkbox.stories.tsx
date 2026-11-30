@@ -8,7 +8,7 @@ const meta = {
   tags: ['autodocs'],
   args: { label: 'Send me the weekly newsletter', hint: 'One email every Friday.' },
   parameters: {
-    docs: { description: { component: 'The checkbox and its optional hint from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-491).' } },
+    docs: { description: { component: 'The checkbox and its optional hint from [Figma](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1959).' } },
   },
 } satisfies Meta<typeof Checkbox>;
 
