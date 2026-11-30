@@ -1,91 +1,148 @@
+/* Source: PragerU Design System v1 / Foundations / Color */
 :root {
-  --cg-primitive-color-prageru-blue-100: #B7F4FF;
-  --cg-primitive-color-prageru-blue-200: #97D6FF;
-  --cg-primitive-color-prageru-blue-300: #78B8F6;
-  --cg-primitive-color-prageru-blue-400: #5B9EDA;
-  --cg-primitive-color-prageru-blue-500: #3B84BF;
-  --cg-primitive-color-prageru-blue-600: #0B6CA4;
-  --cg-primitive-color-prageru-blue-700: #005287;
-  --cg-primitive-color-prageru-blue-800: #00396B;
-  --cg-primitive-color-prageru-blue-900: #002150;
+  --pu-white: #FFFFFF;
 
-  --cg-primitive-color-prageru-orange-100: #FFAE5F;
-  --cg-primitive-color-prageru-orange-200: #FF8C3F;
-  --cg-primitive-color-prageru-orange-300: #FA6818;
-  --cg-primitive-color-prageru-orange-400: #E74C00;
-  --cg-primitive-color-prageru-orange-500: #CE3500;
-  --cg-primitive-color-prageru-orange-600: #B51800;
-  --cg-primitive-color-prageru-orange-700: #970400;
-  --cg-primitive-color-prageru-orange-800: #760000;
-  --cg-primitive-color-prageru-orange-900: #560000;
+  --pu-black: #000000;
 
-  --cg-primitive-color-prageru-secondary-blue-100: #BAF0FF;
-  --cg-primitive-color-prageru-secondary-blue-200: #9AD5FF;
-  --cg-primitive-color-prageru-secondary-blue-300: #79BAFF;
-  --cg-primitive-color-prageru-secondary-blue-400: #539FFF;
-  --cg-primitive-color-prageru-secondary-blue-500: #0D84FF;
-  --cg-primitive-color-prageru-secondary-blue-600: #006AE5;
-  --cg-primitive-color-prageru-secondary-blue-700: #0051C7;
-  --cg-primitive-color-prageru-secondary-blue-800: #0039A9;
-  --cg-primitive-color-prageru-secondary-blue-900: #002389;
+  --pu-navy-950: #07131C;
+  --pu-navy-900: #091924;
+  --pu-navy-850: #0C2130;
+  --pu-navy-800: #002C4A;
+  --pu-navy-700: #0A3D60;
+  --pu-navy-950-a75: rgba(7, 19, 28, 0.75);
+  --pu-navy-950-a50: rgba(7, 19, 28, 0.5);
 
-  --cg-primitive-color-prageru-teal-100: #68F1F1;
-  --cg-primitive-color-prageru-teal-200: #45D5D5;
-  --cg-primitive-color-prageru-teal-300: #0BBABA;
-  --cg-primitive-color-prageru-teal-400: #009D9E;
-  --cg-primitive-color-prageru-teal-500: #008283;
-  --cg-primitive-color-prageru-teal-600: #006769;
-  --cg-primitive-color-prageru-teal-700: #004D50;
-  --cg-primitive-color-prageru-teal-800: #003538;
-  --cg-primitive-color-prageru-teal-900: #001F1E;
+  --pu-blue-50: #E6F2FA;
+  --pu-blue-100: #CCE4F4;
+  --pu-blue-200: #99C9E9;
+  --pu-blue-300: #66ADDD;
+  --pu-blue-400: #3392D2;
+  --pu-blue-500: #0077C7;
+  --pu-blue-600: #0065A8;
+  --pu-blue-700: #00528A;
+  --pu-blue-800: #003D66;
 
-  --cg-primitive-color-prageru-forest-green-100: #91FF88;
-  --cg-primitive-color-prageru-forest-green-200: #71E36B;
-  --cg-primitive-color-prageru-forest-green-300: #54C751;
-  --cg-primitive-color-prageru-forest-green-400: #33AB37;
-  --cg-primitive-color-prageru-forest-green-500: #07901B;
-  --cg-primitive-color-prageru-forest-green-600: #007503;
-  --cg-primitive-color-prageru-forest-green-700: #005A00;
-  --cg-primitive-color-prageru-forest-green-800: #004000;
-  --cg-primitive-color-prageru-forest-green-900: #002800;
+  --pu-slate-50: #F6F9FB;
+  --pu-slate-100: #EEF3F6;
+  --pu-slate-200: #DCE5EB;
+  --pu-slate-300: #B9CAD5;
+  --pu-slate-400: #92A9B9;
+  --pu-slate-500: #546D7F;
+  --pu-slate-600: #4C6475;
+  --pu-slate-700: #344B5B;
+  --pu-slate-800: #1D3242;
 
-  --cg-primitive-color-prageru-lime-100: #CBFF84;
-  --cg-primitive-color-prageru-lime-200: #ADE267;
-  --cg-primitive-color-prageru-lime-300: #90C54C;
-  --cg-primitive-color-prageru-lime-400: #74A930;
-  --cg-primitive-color-prageru-lime-500: #588D0F;
-  --cg-primitive-color-prageru-lime-600: #3C7301;
-  --cg-primitive-color-prageru-lime-700: #1F5900;
-  --cg-primitive-color-prageru-lime-800: #093F00;
-  --cg-primitive-color-prageru-lime-900: #042700;
+  --pu-orange-50: #FDF0E8;
+  --pu-orange-100: #FAD9C4;
+  --pu-orange-300: #F29A66;
+  --pu-orange-500: #D14900;
+  --pu-orange-600: #B33E00;
+  --pu-orange-700: #8F3200;
 
-  --cg-primitive-color-prageru-yellow-100: #FFDF59;
-  --cg-primitive-color-prageru-yellow-200: #F7BC33;
-  --cg-primitive-color-prageru-yellow-300: #D9A113;
-  --cg-primitive-color-prageru-yellow-400: #BB8800;
-  --cg-primitive-color-prageru-yellow-500: #9D6F00;
-  --cg-primitive-color-prageru-yellow-600: #815700;
-  --cg-primitive-color-prageru-yellow-700: #664000;
-  --cg-primitive-color-prageru-yellow-800: #4E2800;
-  --cg-primitive-color-prageru-yellow-900: #3A0F00;
+  --pu-gold-100: #FBF3DC;
+  --pu-gold-300: #F3DFA8;
+  --pu-gold-400: #E7C66F;
+  --pu-gold-500: #CFA94A;
+  --pu-gold-700: #7A5E16;
 
-  --cg-primitive-color-prageru-red-100: #FFA2A5;
-  --cg-primitive-color-prageru-red-200: #FF8187;
-  --cg-primitive-color-prageru-red-300: #FF5A66;
-  --cg-primitive-color-prageru-red-400: #F1344C;
-  --cg-primitive-color-prageru-red-500: #D8173A;
-  --cg-primitive-color-prageru-red-600: #BA0026;
-  --cg-primitive-color-prageru-red-700: #990012;
-  --cg-primitive-color-prageru-red-800: #7A0000;
-  --cg-primitive-color-prageru-red-900: #5B0000;
+  --pu-red-50: #FEF3F2;
+  --pu-red-300: #FDA29B;
+  --pu-red-500: #D92D20;
+  --pu-red-700: #B42318;
 
-  --cg-primitive-color-prageru-purple-100: #FFDDFF;
-  --cg-primitive-color-prageru-purple-200: #F6B7F6;
-  --cg-primitive-color-prageru-purple-300: #DB9BDA;
-  --cg-primitive-color-prageru-purple-400: #BF80BE;
-  --cg-primitive-color-prageru-purple-500: #A367A3;
-  --cg-primitive-color-prageru-purple-600: #884E89;
-  --cg-primitive-color-prageru-purple-700: #6E366F;
-  --cg-primitive-color-prageru-purple-800: #551E57;
-  --cg-primitive-color-prageru-purple-900: #3D033F;
+  --pu-green-50: #ECFDF3;
+  --pu-green-300: #75E0A7;
+  --pu-green-600: #079455;
+  --pu-green-700: #067647;
+}
+
+:root,
+[data-pu-theme='light'] {
+  color-scheme: light;
+  --pu-color-bg-canvas: var(--pu-white);
+  --pu-color-bg-subtle: var(--pu-slate-100);
+  --pu-color-bg-surface: var(--pu-white);
+  --pu-color-bg-surface-raised: var(--pu-white);
+  --pu-color-bg-inverse: var(--pu-navy-950);
+  --pu-color-bg-brand: var(--pu-blue-500);
+  --pu-color-bg-brand-hover: var(--pu-blue-600);
+  --pu-color-bg-brand-subtle: var(--pu-blue-50);
+  --pu-color-bg-donate: var(--pu-orange-500);
+  --pu-color-bg-donate-hover: var(--pu-orange-600);
+  --pu-color-bg-premium: var(--pu-gold-400);
+  --pu-color-bg-premium-hover: var(--pu-gold-500);
+  --pu-color-bg-neutral-hover: var(--pu-slate-100);
+  --pu-color-bg-disabled: var(--pu-slate-200);
+  --pu-color-bg-danger-subtle: var(--pu-red-50);
+  --pu-color-bg-success-subtle: var(--pu-green-50);
+  --pu-color-bg-scrim: var(--pu-navy-950-a75);
+
+  --pu-color-text-primary: var(--pu-navy-800);
+  --pu-color-text-secondary: var(--pu-slate-600);
+  --pu-color-text-tertiary: var(--pu-slate-500);
+  --pu-color-text-inverse: var(--pu-white);
+  --pu-color-text-on-brand: var(--pu-white);
+  --pu-color-text-on-premium: var(--pu-navy-950);
+  --pu-color-text-link: var(--pu-blue-600);
+  --pu-color-text-brand: var(--pu-blue-500);
+  --pu-color-text-disabled: var(--pu-slate-400);
+  --pu-color-text-danger: var(--pu-red-700);
+  --pu-color-text-success: var(--pu-green-700);
+  --pu-color-text-accent: var(--pu-orange-500);
+
+  --pu-color-border-default: var(--pu-slate-200);
+  --pu-color-border-strong: var(--pu-slate-300);
+  --pu-color-border-focus: var(--pu-blue-500);
+  --pu-color-border-danger: var(--pu-red-500);
+  --pu-color-border-brand: var(--pu-blue-500);
+
+  --pu-color-icon-primary: var(--pu-navy-800);
+  --pu-color-icon-secondary: var(--pu-slate-500);
+  --pu-color-icon-on-brand: var(--pu-white);
+  --pu-color-icon-brand: var(--pu-blue-500);
+}
+
+[data-pu-theme='dark'] {
+  color-scheme: dark;
+  --pu-color-bg-canvas: var(--pu-navy-950);
+  --pu-color-bg-subtle: var(--pu-navy-900);
+  --pu-color-bg-surface: var(--pu-navy-850);
+  --pu-color-bg-surface-raised: var(--pu-navy-800);
+  --pu-color-bg-inverse: var(--pu-white);
+  --pu-color-bg-brand: var(--pu-blue-500);
+  --pu-color-bg-brand-hover: var(--pu-blue-400);
+  --pu-color-bg-brand-subtle: var(--pu-navy-800);
+  --pu-color-bg-donate: var(--pu-orange-500);
+  --pu-color-bg-donate-hover: var(--pu-orange-600);
+  --pu-color-bg-premium: var(--pu-gold-400);
+  --pu-color-bg-premium-hover: var(--pu-gold-300);
+  --pu-color-bg-neutral-hover: var(--pu-navy-800);
+  --pu-color-bg-disabled: var(--pu-slate-800);
+  --pu-color-bg-danger-subtle: var(--pu-navy-850);
+  --pu-color-bg-success-subtle: var(--pu-navy-850);
+  --pu-color-bg-scrim: var(--pu-navy-950-a75);
+
+  --pu-color-text-primary: var(--pu-white);
+  --pu-color-text-secondary: var(--pu-slate-300);
+  --pu-color-text-tertiary: var(--pu-slate-400);
+  --pu-color-text-inverse: var(--pu-navy-950);
+  --pu-color-text-on-brand: var(--pu-white);
+  --pu-color-text-on-premium: var(--pu-navy-950);
+  --pu-color-text-link: var(--pu-blue-300);
+  --pu-color-text-brand: var(--pu-blue-300);
+  --pu-color-text-disabled: var(--pu-slate-600);
+  --pu-color-text-danger: var(--pu-red-300);
+  --pu-color-text-success: var(--pu-green-300);
+  --pu-color-text-accent: var(--pu-orange-300);
+
+  --pu-color-border-default: var(--pu-slate-800);
+  --pu-color-border-strong: var(--pu-slate-700);
+  --pu-color-border-focus: var(--pu-blue-300);
+  --pu-color-border-danger: var(--pu-red-300);
+  --pu-color-border-brand: var(--pu-blue-400);
+
+  --pu-color-icon-primary: var(--pu-white);
+  --pu-color-icon-secondary: var(--pu-slate-400);
+  --pu-color-icon-on-brand: var(--pu-white);
+  --pu-color-icon-brand: var(--pu-blue-300);
 }

@@ -1,11 +1,12 @@
+/* Button state colors follow the Primary and Secondary component specs. */
 .cg-button {
   --button-height: var(--cg-size-button-md-height, 40px);
   --button-padding: var(--cg-space-button-md-inline, 18px);
   --button-font-size: 16px;
-  --button-default: var(--cg-action-primary-default, var(--cg-primitive-color-prageru-orange-300));
-  --button-pressed: var(--cg-action-primary-pressed, var(--cg-primitive-color-prageru-orange-400));
-  --button-focus-ring: var(--cg-action-primary-focus-ring, var(--cg-primitive-color-prageru-orange-500));
-  --button-label: var(--cg-action-primary-label, #fff);
+  --button-default: var(--cg-action-primary-default, #fa6818);
+  --button-pressed: var(--cg-action-primary-pressed, #e74c00);
+  --button-focus-ring: var(--cg-action-primary-focus-ring, #ce3500);
+  --button-label: var(--cg-action-primary-label, var(--pu-white));
   --button-hover: var(--cg-action-primary-hover, radial-gradient(
     ellipse 75% 150% at 100% 114.2% in srgb,
     #ffb70f 0%, #ff8608 50%, #ff5400 100%
@@ -29,13 +30,13 @@
 }
 
 .cg-button[data-variant='secondary'] {
-  --button-default: var(--cg-action-secondary-default, var(--cg-primitive-color-prageru-blue-700));
-  --button-pressed: var(--cg-action-secondary-pressed, var(--cg-primitive-color-prageru-blue-800));
-  --button-focus-ring: var(--cg-action-secondary-focus-ring, var(--cg-primitive-color-prageru-secondary-blue-700));
-  --button-label: var(--cg-action-secondary-label, #fff);
+  --button-default: var(--cg-action-secondary-default, #005287);
+  --button-pressed: var(--cg-action-secondary-pressed, #00396b);
+  --button-focus-ring: var(--cg-action-secondary-focus-ring, #0051c7);
+  --button-label: var(--cg-action-secondary-label, var(--pu-white));
   --button-hover: linear-gradient(
     to bottom in srgb,
-    var(--cg-action-secondary-start, #0077c7),
+    var(--cg-action-secondary-start, var(--pu-blue-500)),
     var(--cg-action-secondary-end, #00426e)
   );
 }
