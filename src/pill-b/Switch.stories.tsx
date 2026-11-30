@@ -2,12 +2,13 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Switch } from './SelectionControls';
 
 const meta = {
-  title: 'Components/Pill B/Switch',
+  id: 'components-pill-b-switch',
+  title: 'Components/Switch',
   component: Switch,
   tags: ['autodocs'],
   args: { label: 'Autoplay next video' },
   parameters: {
-    docs: { description: { component: 'The on, off, and disabled states from [Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-520).' } },
+    docs: { description: { component: 'The on, off, and disabled states from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-520).' } },
   },
 } satisfies Meta<typeof Switch>;
 

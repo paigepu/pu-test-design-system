@@ -3,7 +3,8 @@ import { Icon, iconNames } from './Icon';
 import './StoryGallery.css';
 
 const meta = {
-  title: 'Components/Icons',
+  id: 'components-icons',
+  title: 'Foundations/Icons',
   component: Icon,
   args: { name: 'search' },
   argTypes: { name: { control: 'select', options: iconNames } },

@@ -2,12 +2,13 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Checkbox } from './SelectionControls';
 
 const meta = {
-  title: 'Components/Pill B/Checkbox',
+  id: 'components-pill-b-checkbox',
+  title: 'Components/Checkbox',
   component: Checkbox,
   tags: ['autodocs'],
   args: { label: 'Send me the weekly newsletter', hint: 'One email every Friday.' },
   parameters: {
-    docs: { description: { component: 'The checkbox and its optional hint from [Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-491).' } },
+    docs: { description: { component: 'The checkbox and its optional hint from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-491).' } },
   },
 } satisfies Meta<typeof Checkbox>;
 

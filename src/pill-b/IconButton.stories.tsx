@@ -3,14 +3,15 @@ import { IconButton } from './IconButton';
 import './StoryGallery.css';
 
 const meta = {
-  title: 'Components/Pill B/Icon Button',
+  id: 'components-pill-b-icon-button',
+  title: 'Components/Icon Button',
   component: IconButton,
   tags: ['autodocs'],
   args: { label: 'Search', variant: 'filled' },
   argTypes: { variant: { control: 'inline-radio', options: ['filled', 'ghost'] } },
   parameters: {
     layout: 'centered',
-    docs: { description: { component: 'Filled and Ghost versions from [Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-385). Give each icon button an accessible label.' } },
+    docs: { description: { component: 'Filled and Ghost versions from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-385). Give each icon button an accessible label.' } },
   },
 } satisfies Meta<typeof IconButton>;
 
@@ -18,9 +19,10 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Filled: Story = {};
-export const Ghost: Story = { args: { variant: 'ghost' } };
+export const Filled: Story = { name: 'Playground' };
+export const Ghost: Story = { tags: ['!dev', '!autodocs'], args: { variant: 'ghost' } };
 export const AllVariants: Story = {
+  name: 'All variants',
   parameters: { controls: { disable: true } },
   render: (args) => (
     <table className="pill-story-matrix">

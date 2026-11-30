@@ -5,12 +5,13 @@ const email = 'you@example.com';
 const hint = 'We will only use this to send receipts.';
 
 const meta = {
-  title: 'Components/Pill B/Text Field',
+  id: 'components-pill-b-text-field',
+  title: 'Components/Text Field',
   component: TextField,
   tags: ['autodocs'],
   args: { label: 'Email address', type: 'email', placeholder: email, hint },
   parameters: {
-    docs: { description: { component: 'Editable input, hint and error treatment from [Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-453).' } },
+    docs: { description: { component: 'Editable input, hint and error treatment from [Pill B in Figma](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=53-453).' } },
   },
 } satisfies Meta<typeof TextField>;
 

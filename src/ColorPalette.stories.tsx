@@ -91,7 +91,8 @@ function PragerUColorPalette() {
 }
 
 const meta = {
-  title: 'Foundations/Color palette',
+  id: 'foundations-color-palette',
+  title: 'Foundations/Color',
   component: PragerUColorPalette,
   parameters: { layout: 'fullscreen', controls: { disable: true } },
 } satisfies Meta<typeof PragerUColorPalette>;

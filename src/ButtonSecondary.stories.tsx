@@ -4,18 +4,11 @@ import { buttonMeta, buttonStories } from './Button.examples';
 
 const meta = {
   ...buttonMeta,
-  tags: ['autodocs'],
+  // Keep direct links to the earlier Secondary stories.
+  tags: ['!dev'],
   id: 'components-button-secondary',
   title: 'Components/Button/Secondary',
   args: { ...buttonMeta.args, variant: 'secondary' },
-  parameters: {
-    ...buttonMeta.parameters,
-    docs: {
-      description: {
-        component: 'The secondary action from [Figma](https://www.figma.com/design/h7W0dZwiInkBNEpQ5z4IMW?node-id=48-665). Use pending while an action is in progress and disabled when it is unavailable.',
-      },
-    },
-  },
 } satisfies Meta<typeof Button>;
 
 export default meta;

@@ -6,7 +6,7 @@ Each button includes three sizes, six states, and an interactive example. The v1
 
 ## Pill B components
 
-Storybook includes the Icon Button, Text Field, Search Field, Checkbox, Switch, and 24px icon catalog from the [v1 Components page](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=2-132). The controls use native HTML and the v1 color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
+Under Components, Storybook lists Button, Icon Button, Text Field, Search Field, Checkbox, and Switch. The Button playground and variant grid cover both Primary and Secondary. The Pill B controls and the 24px icon catalog come from the [v1 Components page](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=2-132). The icon catalog lives under Foundations. The controls use native HTML and the v1 color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
 
 ## Typography and layout
 

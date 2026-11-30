@@ -19,3 +19,14 @@
   gap: 12px;
   font: 14px / 1.5 system-ui, sans-serif;
 }
+
+.button-variant-groups {
+  display: grid;
+  gap: 20px;
+}
+
+.button-variants caption {
+  padding-inline: 12px;
+  text-align: start;
+  font-weight: 600;
+}

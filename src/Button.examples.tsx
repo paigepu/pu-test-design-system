@@ -14,7 +14,7 @@ export const buttonMeta = {
     pending: { control: 'boolean' },
     disabled: { control: 'boolean' },
     type: { control: 'select', options: ['button', 'submit', 'reset'] },
-    variant: { control: false },
+    variant: { control: 'inline-radio', options: ['primary', 'secondary'] },
   },
   parameters: { layout: 'centered' },
 } satisfies Meta<typeof Button>;
@@ -58,12 +58,11 @@ const states: {
 
 const sizes = ['md', 'sm', 'xs'] as const;
 
-const AllVariants: Story = {
-  name: 'All variants',
-  parameters: { layout: 'padded', controls: { exclude: ['size', 'pending', 'disabled', 'type'] } },
-  render: (args) => (
+export function ButtonVariantMatrix({ variant = 'primary', ...args }: ButtonProps) {
+  return (
     <div className="button-variants">
       <table>
+        <caption>{variant === 'primary' ? 'Primary' : 'Secondary'}</caption>
         <thead>
           <tr>
             <th scope="col">Size</th>
@@ -76,7 +75,7 @@ const AllVariants: Story = {
               <th scope="row">{size.toUpperCase()}</th>
               {states.map(({ name, preview, props }) => (
                 <td key={name}>
-                  <Button {...args} {...props} size={size} data-button-preview={preview} />
+                  <Button {...args} {...props} variant={variant} size={size} data-button-preview={preview} />
                 </td>
               ))}
             </tr>
@@ -84,7 +83,18 @@ const AllVariants: Story = {
         </tbody>
       </table>
     </div>
-  ),
+  );
+}
+
+export const matrixParameters = {
+  layout: 'padded',
+  controls: { exclude: ['variant', 'size', 'pending', 'disabled', 'type'] },
+} as const;
+
+const AllVariants: Story = {
+  name: 'All variants',
+  parameters: matrixParameters,
+  render: (args) => <ButtonVariantMatrix {...args} />,
 };
 
 function InteractiveExample(args: ButtonProps) {
