@@ -4,6 +4,10 @@ The PragerU design system in React and TypeScript. Storybook includes the [prima
 
 Each button includes three sizes, six states, and an interactive example. The v1 palette defines 46 primitive colors and 38 semantic roles in `src/colors.css`. Light is the default. Set `data-pu-theme="dark"` on a container to use the Dark roles inside it.
 
+## Pill B components
+
+Storybook includes the Icon Button, Text Field, Search Field, Checkbox, Switch, and 24px icon catalog from the [v1 Components page](https://www.figma.com/design/F9meYKiydfDBoNzQkNWf77?node-id=2-132). The controls use native HTML and the v1 color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
+
 ## Typography and layout
 
 Import `src/typography.css` for the 17 type styles. Each style has a `--pu-type-*` font token and a `.pu-type-*` class. Use the classes to apply letter spacing and casing alongside the font.

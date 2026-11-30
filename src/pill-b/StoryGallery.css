@@ -1,0 +1,41 @@
+@import '../colors.css';
+@import '../layout.css';
+@import '../typography.css';
+
+.pill-story-icons,
+.pill-story-matrix {
+  color: var(--pu-color-text-primary);
+  font: var(--pu-type-body-s);
+}
+
+.pill-story-icons {
+  display: flex;
+  flex-wrap: wrap;
+  max-inline-size: 800px;
+  gap: var(--pu-spacing-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pill-story-icons li {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--pu-spacing-2);
+  box-sizing: border-box;
+  inline-size: 92px;
+  min-block-size: 84px;
+  border: 1px solid var(--pu-color-border-default);
+  border-radius: var(--pu-radius-md);
+  background: var(--pu-color-bg-surface);
+  font: var(--pu-type-caption);
+}
+
+.pill-story-matrix {
+  border-spacing: var(--pu-spacing-3);
+}
+
+.pill-story-matrix th {
+  text-align: start;
+}
