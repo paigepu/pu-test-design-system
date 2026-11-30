@@ -1,0 +1,33 @@
+/* Source: PragerU Design System v1 / Foundations / Spacing, Radius & Elevation. */
+:root {
+  --pu-spacing-0: 0px;
+  --pu-spacing-1: 4px;
+  --pu-spacing-2: 8px;
+  --pu-spacing-3: 12px;
+  --pu-spacing-4: 16px;
+  --pu-spacing-5: 20px;
+  --pu-spacing-6: 24px;
+  --pu-spacing-8: 32px;
+  --pu-spacing-10: 40px;
+  --pu-spacing-12: 48px;
+  --pu-spacing-16: 64px;
+  --pu-spacing-20: 80px;
+  --pu-spacing-24: 96px;
+
+  --pu-radius-none: 0px;
+  --pu-radius-xs: 4px;
+  --pu-radius-sm: 6px;
+  --pu-radius-md: 12px;
+  --pu-radius-lg: 16px;
+  --pu-radius-full: 9999px;
+
+  --pu-elevation-1: 0 1px 3px 0 rgb(7 19 28 / 6%), 0 1px 2px 0 rgb(7 19 28 / 8%);
+  --pu-elevation-2: 0 2px 4px 0 rgb(7 19 28 / 6%), 0 4px 12px 0 rgb(7 19 28 / 10%);
+  --pu-elevation-3: 0 4px 12px 0 rgb(7 19 28 / 8%), 0 16px 40px 0 rgb(7 19 28 / 18%);
+  --pu-focus-ring: 0 0 0 4px rgb(0 119 199 / 40%);
+
+  --pu-layout-columns: 12;
+  --pu-layout-max-content: 1280px;
+  --pu-layout-desktop-gutter: var(--pu-spacing-6);
+  --pu-layout-mobile-margin: var(--pu-spacing-4);
+}
