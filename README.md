@@ -17,6 +17,8 @@ The PragerU design system in React and TypeScript. The [PU Design System Figma f
 - [Search Field](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1952)
 - [Checkbox](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1959)
 - [Switch](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-1988)
+- [Chip](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-2073)
+- [Badge](https://www.figma.com/design/8Uf6aADFis9HclGiNACVcT/PU-Design-System?node-id=1-2092)
 
 The Pill B controls use native HTML and the color, spacing, and radius tokens. Their text follows the Inter treatments specified on the component frames.
 

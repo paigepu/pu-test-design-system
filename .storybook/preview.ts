@@ -6,7 +6,7 @@ const preview: Preview = {
       storySort: {
         order: [
           'Foundations', ['Color', 'Typography', 'Spacing, Radius & Elevation', 'Icons'],
-          'Components', ['Button', 'Icon Button', 'Text Field', 'Search Field', 'Checkbox', 'Switch'],
+          'Components', ['Button', 'Icon Button', 'Text Field', 'Search Field', 'Checkbox', 'Switch', 'Chip', 'Badge'],
         ],
       },
     },

@@ -1,0 +1,48 @@
+@import '@fontsource/inter/300.css';
+@import './colors.css';
+@import './layout.css';
+
+.pu-chip {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--pu-spacing-1);
+  min-block-size: 24px;
+  padding-inline: 10px;
+  border-radius: var(--pu-radius-full);
+  background: var(--pu-color-bg-subtle);
+  color: var(--pu-color-text-primary);
+  font: 300 12px/18px Inter, Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.pu-chip[data-variant='inverse'] {
+  background: var(--pu-color-bg-inverse);
+  color: var(--pu-color-text-inverse);
+}
+
+.pu-chip[data-variant='accent'] {
+  background: var(--pu-color-bg-brand);
+  color: var(--pu-color-text-on-brand);
+}
+
+.pu-chip[data-variant='warm'] {
+  background: var(--pu-color-bg-premium);
+  color: var(--pu-color-text-on-premium);
+}
+
+.pu-chip[data-variant='new'] {
+  background: var(--pu-color-bg-donate);
+  color: var(--pu-color-text-on-brand);
+}
+
+.pu-chip[data-variant='overlay'] {
+  background: var(--pu-color-bg-scrim);
+  color: var(--pu-color-text-on-brand);
+}
+
+.pu-chip__icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}

@@ -1,0 +1,23 @@
+@import '@fontsource/ibm-plex-mono/400.css';
+@import './colors.css';
+@import './layout.css';
+
+.pu-badge {
+  --badge-tracking: .5px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border: 1px solid var(--pu-color-border-brand);
+  border-radius: var(--pu-radius-xs);
+  color: var(--pu-color-text-primary);
+  font: 400 10px/15px 'IBM Plex Mono', monospace;
+  letter-spacing: var(--badge-tracking);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pu-badge__label:not(:empty) {
+  /* CSS letter spacing also adds space after the last glyph. */
+  margin-inline-end: calc(-1 * var(--badge-tracking));
+}
